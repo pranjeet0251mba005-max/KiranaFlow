@@ -1,0 +1,8 @@
+{
+  "name": "KiranaFlow Pro",
+  "description": "KiranaFlow Pro - Grocery retail operating system and micro-SaaS platform for Indian Kirana store owners and regional onboarding administrators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
